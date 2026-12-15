@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Hostel &amp; Mess Survival Hub</title>
+    <link rel="stylesheet" href="Assets/style1.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <span class="brand-badge" aria-hidden="true">CH</span>
+                <div>
+                    <h1>Campus Hostel &amp; Mess Survival Hub</h1>
+                    <p class="subtitle">Daily mess menus, facility schedules, passes &amp; emergency contacts</p>
+                </div>
+            </div>
+            <span class="status-pill status-open">Hostel Operations: Active</span>
+        </div>
+    </header>
+
+    <nav class="sticky-nav" aria-label="Primary Navigation">
+        <div class="container nav-links">
+            <a href="#mess-menu">Mess Menu</a>
+            <a href="#hostel-timings">Hostel Timings</a>
+            <a href="#gate-pass-form">Gate Pass Form</a>
+            <a href="#emergency-contacts">Emergency Contacts</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Day-by-Day Mess Menu (CSS-Only Tabs) -->
+        <section id="mess-menu" class="card-section" aria-labelledby="mess-menu-heading">
+            <div class="section-header">
+                <h2 id="mess-menu-heading">Day-by-Day Mess Menu</h2>
+                <p>Select a day to view Breakfast, Lunch, Snacks, and Dinner timings and dishes.</p>
+            </div>
+
+            <div class="mess-tabs">
+                <!-- Radio inputs for pure CSS tab switching -->
+                <input type="radio" name="mess-day" id="day-mon" checked />
+                <input type="radio" name="mess-day" id="day-tue" />
+                <input type="radio" name="mess-day" id="day-wed" />
+                <input type="radio" name="mess-day" id="day-thu" />
+                <input type="radio" name="mess-day" id="day-fri" />
+                <input type="radio" name="mess-day" id="day-sat" />
+                <input type="radio" name="mess-day" id="day-sun" />
+
+                <div class="tab-labels" role="tablist" aria-label="Days of the week">
+                    <label for="day-mon">Monday</label>
+                    <label for="day-tue">Tuesday</label>
+                    <label for="day-wed">Wednesday</label>
+                    <label for="day-thu">Thursday</label>
+                    <label for="day-fri">Friday</label>
+                    <label for="day-sat">Saturday</label>
+                    <label for="day-sun">Sunday</label>
+                </div>
+
+                <!-- Monday -->
+                <div class="tab-panel panel-mon">
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Meal</th>
+                                    <th>Timings</th>
+                                    <th>Menu Items</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Breakfast</strong></td>
+                                    <td>7:30 AM – 9:15 AM</td>
+                                    <td>Aloo Paratha, Curd, Boiled Eggs / Banana, Tea &amp; Coffee</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lunch</strong></td>
+                                    <td>12:30 PM – 2:15 PM</td>
+                                    <td>Rajma Chawal, Jeera Aloo, Roti, Salad, Boondi Raita</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Snacks</strong></td>
+                                    <td>5:00 PM – 6:00 PM</td>
+                                    <td>Samosa, Mint Chutney, Masala Chai</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dinner</strong></td>
+                                    <td>8:00 PM – 9:45 PM</td>
+                                    <td>Paneer Butter Masala, Dal Tadka, Steamed Rice, Roti, Gulab Jamun</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tuesday -->
+                <div class="tab-panel panel-tue">
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Meal</th>
+                                    <th>Timings</th>
+                                    <th>Menu Items</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Breakfast</strong></td>
+                                    <td>7:30 AM – 9:15 AM</td>
+                                    <td>Poha, Sev, Sprouts Salad, Bread Butter Jam, Tea &amp; Milk</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lunch</strong></td>
+                                    <td>12:30 PM – 2:15 PM</td>
+                                    <td>Kadhi Pakora, Bhindi Masala, Steamed Rice, Roti, Papad</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Snacks</strong></td>
+                                    <td>5:00 PM – 6:00 PM</td>
+                                    <td>Veg Cutlet, Ketchup, Coffee / Tea</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dinner</strong></td>
+                                    <td>8:00 PM – 9:45 PM</td>
+                                    <td>Egg Curry / Mixed Veg, Black Dal, Rice, Roti, Fruit Custard</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Wednesday -->
+                <div class="tab-panel panel-wed">
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Meal</th>
+                                    <th>Timings</th>
+                                    <th>Menu Items</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Breakfast</strong></td>
+                                    <td>7:30 AM – 9:15 AM</td>
+                                    <td>Idli Sambar, Coconut Chutney, Omelette / Sprouts, Tea &amp; Coffee</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lunch</strong></td>
+                                    <td>12:30 PM – 2:15 PM</td>
+                                    <td>Chole Masala, Aloo Gobi, Pulao, Roti, Green Salad</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Snacks</strong></td>
+                                    <td>5:00 PM – 6:00 PM</td>
+                                    <td>Bread Pakora, Tamarind Chutney, Masala Chai</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dinner</strong></td>
+                                    <td>8:00 PM – 9:45 PM</td>
+                                    <td>Chicken Curry / Matar Paneer, Dal Makhani, Rice, Roti, Kheer</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Thursday -->
+                <div class="tab-panel panel-thu">
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Meal</th>
+                                    <th>Timings</th>
+                                    <th>Menu Items</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Breakfast</strong></td>
+                                    <td>7:30 AM – 9:15 AM</td>
+                                    <td>Stuffed Gobhi Paratha, Pickle, Curd, Seasonal Fruit, Tea &amp; Milk</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lunch</strong></td>
+                                    <td>12:30 PM – 2:15 PM</td>
+                                    <td>Dal Panchmel, Lauki Chana, Steamed Rice, Roti, Curd</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Snacks</strong></td>
+                                    <td>5:00 PM – 6:00 PM</td>
+                                    <td>Kachori, Aloo Sabzi, Tea / Coffee</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dinner</strong></td>
+                                    <td>8:00 PM – 9:45 PM</td>
+                                    <td>Kadai Paneer, Yellow Dal, Jeera Rice, Roti, Suji Halwa</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Friday -->
+                <div class="tab-panel panel-fri">
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Meal</th>
+                                    <th>Timings</th>
+                                    <th>Menu Items</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Breakfast</strong></td>
+                                    <td>7:30 AM – 9:15 AM</td>
+                                    <td>Upma, Chutney, Boiled Eggs / Chana Chaat, Bread &amp; Butter, Tea</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lunch</strong></td>
+                                    <td>12:30 PM – 2:15 PM</td>
+                                    <td>Veg Pulao, Dal Fry, Aloo Matar, Roti, Onion Salad</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Snacks</strong></td>
+                                    <td>5:00 PM – 6:00 PM</td>
+                                    <td>Banana / Onion Pakora, Green Chutney, Masala Chai</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dinner</strong></td>
+                                    <td>8:00 PM – 9:45 PM</td>
+                                    <td>Chilli Paneer / Veg Kolhapuri, Dal Tadka, Rice, Roti, Ice Cream</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Saturday -->
+                <div class="tab-panel panel-sat">
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Meal</th>
+                                    <th>Timings</th>
+                                    <th>Menu Items</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Breakfast</strong></td>
+                                    <td>8:00 AM – 9:45 AM</td>
+                                    <td>Chole Bhature, Pickled Onion, Tea &amp; Coffee</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lunch</strong></td>
+                                    <td>12:30 PM – 2:15 PM</td>
+                                    <td>Moong Dal Khichdi, Kadhi, Aloo Bhujia, Roti, Papad</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Snacks</strong></td>
+                                    <td>5:00 PM – 6:00 PM</td>
+                                    <td>Pav Bhaji, Chopped Onion &amp; Lemon, Tea / Coffee</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dinner</strong></td>
+                                    <td>8:00 PM – 9:45 PM</td>
+                                    <td>Dum Aloo, Dal Makhani, Veg Biryani, Raita, Jalebi</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Sunday -->
+                <div class="tab-panel panel-sun">
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Meal</th>
+                                    <th>Timings</th>
+                                    <th>Menu Items</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Breakfast</strong></td>
+                                    <td>8:00 AM – 10:00 AM</td>
+                                    <td>Masala Dosa, Sambar, Coconut Chutney, Banana, Tea &amp; Coffee</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lunch</strong></td>
+                                    <td>12:30 PM – 2:30 PM</td>
+                                    <td>Special Biryani / Paneer Tikka Masala, Dal, Salad, Raita, Rasgulla</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Snacks</strong></td>
+                                    <td>5:00 PM – 6:00 PM</td>
+                                    <td>Grilled Veg Sandwich, Cold Coffee / Masala Chai</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dinner</strong></td>
+                                    <td>8:00 PM – 9:45 PM</td>
+                                    <td>Palak Paneer, Dal Tadka, Steamed Rice, Roti, Brownie</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hostel Facilities & Timings -->
+        <section id="hostel-timings" class="card-section" aria-labelledby="facilities-heading">
+            <div class="section-header">
+                <h2 id="facilities-heading">Hostel Facilities &amp; Timings</h2>
+                <p>Daily schedules and operational status across key hostel services.</p>
+            </div>
+
+            <div class="facilities-grid">
+                <article class="facility-card">
+                    <div class="facility-top">
+                        <h3>Night Canteen</h3>
+                        <span class="status-pill status-open">Open</span>
+                    </div>
+                    <p class="facility-time"><strong>Hours:</strong> 10:30 PM – 2:00 AM (Daily)</p>
+                    <p>Snacks, maggi, sandwiches, cold beverages, and hot tea/coffee available at Block A tuck shop.</p>
+                </article>
+
+                <article class="facility-card">
+                    <div class="facility-top">
+                        <h3>Laundry Pickup</h3>
+                        <span class="status-pill status-scheduled">Scheduled</span>
+                    </div>
+                    <p class="facility-time"><strong>Days:</strong> Tue &amp; Fri (8:00 AM – 11:00 AM)</p>
+                    <p>Drop labeled laundry bags at the ground-floor collection point; returned washed and folded in 48
+                        hours.</p>
+                </article>
+
+                <article class="facility-card">
+                    <div class="facility-top">
+                        <h3>Hostel Gym</h3>
+                        <span class="status-pill status-open">Active</span>
+                    </div>
+                    <p class="facility-time"><strong>Slots:</strong> 5:30 AM – 9:00 AM &amp; 4:30 PM – 9:30 PM</p>
+                    <p>Valid hostel ID card required at entry; closed on Sundays for equipment sanitization.</p>
+                </article>
+
+                <article class="facility-card">
+                    <div class="facility-top">
+                        <h3>Wi-Fi Support</h3>
+                        <span class="status-pill status-notice">Helpdesk</span>
+                    </div>
+                    <p class="facility-time"><strong>Desk Hours:</strong> 9:00 AM – 7:00 PM (Mon–Sat)</p>
+                    <p>Campus network SSID <code>HOSTEL-NET</code>; report MAC address or router issues at IT Desk, Room
+                        102.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Gate Pass & Room Complaint Form -->
+        <section id="gate-pass-form" class="card-section" aria-labelledby="form-heading">
+            <div class="section-header">
+                <h2 id="form-heading">Gate Pass &amp; Room Complaint Form</h2>
+                <p>Submit a leave/gate pass request or log a room maintenance issue. Fields highlight as you focus and
+                    complete valid entries.</p>
+            </div>
+
+            <form class="hub-form" action="#" method="post">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="student-name">Full Name <span aria-hidden="true">*</span></label>
+                        <input type="text" id="student-name" name="student_name" placeholder="e.g., Dhruv Jindal"
+                            minlength="2" required />
+                        <small class="hint">Enter your full name as registered in hostel records.</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="room-number">Room Number <span aria-hidden="true">*</span></label>
+                        <input type="text" id="room-number" name="room_number" placeholder="e.g., B-204"
+                            pattern="[A-Za-z]-[0-9]{3}" title="Format: Letter, hyphen, and 3 digits (e.g., B-204)"
+                            required />
+                        <small class="hint">Format: Block-Room (e.g., B-204).</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="leave-date">Leave / Visit Date <span aria-hidden="true">*</span></label>
+                        <input type="date" id="leave-date" name="leave_date" required />
+                        <small class="hint">Select the date of departure or requested check.</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="issue-category">Request / Issue Category <span aria-hidden="true">*</span></label>
+                        <select id="issue-category" name="issue_category" required>
+                            <option value="">-- Select a category --</option>
+                            <option value="day-gate-pass">Day Gate Pass (Local Market / Campus)</option>
+                            <option value="night-overnight-leave">Overnight / Weekend Leave Pass</option>
+                            <option value="electrical-plumbing">Room Maintenance (Electrical / Plumbing)</option>
+                            <option value="furniture-cleaning">Furniture / Housekeeping Request</option>
+                            <option value="network-issue">Room LAN / Wi-Fi Issue</option>
+                        </select>
+                        <small class="hint">Choose whether this is a gate pass or maintenance ticket.</small>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="details">Destination or Issue Details <span aria-hidden="true">*</span></label>
+                    <textarea id="details" name="details" rows="4"
+                        placeholder="Provide destination, return time, or exact details of the room issue..."
+                        minlength="10" required></textarea>
+                    <small class="hint">Minimum 10 characters required.</small>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Submit Request</button>
+                    <button type="reset" class="btn-secondary">Clear Form</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Emergency Contacts Section -->
+        <section id="emergency-contacts" class="card-section" aria-labelledby="emergency-heading">
+            <div class="section-header">
+                <h2 id="emergency-heading">Emergency Contacts</h2>
+                <p>Reach out immediately for urgent hostel, medical, or security assistance.</p>
+            </div>
+
+            <div class="contacts-grid">
+                <article class="contact-card urgent">
+                    <h3>Chief Hostel Warden</h3>
+                    <p class="contact-role">Hostel Administration &amp; Leave Approval</p>
+                    <p class="contact-detail"><strong>Phone:</strong> <a href="tel:+911725550101">+91 172 555 0101</a>
+                    </p>
+                    <p class="contact-detail"><strong>Office:</strong> Admin Block, Ground Floor</p>
+                </article>
+
+                <article class="contact-card urgent">
+                    <h3>Campus Medical Room</h3>
+                    <p class="contact-role">24/7 First Aid &amp; On-Call Doctor</p>
+                    <p class="contact-detail"><strong>Intercom Ext.:</strong> <code>2100</code> / <code>2101</code></p>
+                    <p class="contact-detail"><strong>Helpline:</strong> <a href="tel:+911725550199">+91 172 555
+                            0199</a></p>
+                </article>
+
+                <article class="contact-card">
+                    <h3>Main Gate Security</h3>
+                    <p class="contact-role">Entry/Exit Verification &amp; Night Patrol</p>
+                    <p class="contact-detail"><strong>Phone:</strong> <a href="tel:+911725550108">+91 172 555 0108</a>
+                    </p>
+                    <p class="contact-detail"><strong>Intercom Ext.:</strong> <code>1008</code></p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>Campus Hostel &amp; Mess Survival Hub &bull; Built with semantic HTML5 &amp; CSS3</p>
+            <p class="footer-note">Static reference page — verify official notices on the hostel board for special
+                holidays.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
