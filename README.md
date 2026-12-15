@@ -22,3 +22,10 @@ Files & Technical Scope:
 1. index.html: Semantic page structure using header, nav, section, table, form, and footer elements.
 
 2. Assets/style1.css: Styling, Flexbox and CSS Grid layouts, pure CSS tab switching, and media queries for mobile responsiveness.
+
+Submission Details: 
+
+1. Submitted By :- Dhruv Jindal
+2. Roll no. :- 2610992089
+3. Class / Section :- BE - CSE (AI/ML) - G13
+4. Submitted to :- Mr. Mayank Khanna
