@@ -182,9 +182,7 @@ main {
   color: var(--accent-amber);
 }
 
-/* ==========================================================================
-   CSS-Only Day-by-Day Mess Menu Tabs
-   ========================================================================== */
+
 .mess-tabs input[type="radio"] {
   position: absolute;
   opacity: 0;
@@ -294,9 +292,6 @@ tbody tr:nth-child(even) {
   background-color: #fafbfd;
 }
 
-/* ==========================================================================
-   Hostel Facilities Grid
-   ========================================================================== */
 .facilities-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -337,9 +332,7 @@ tbody tr:nth-child(even) {
   color: var(--text-muted);
 }
 
-/* ==========================================================================
-   Gate Pass & Room Complaint Form (:focus and :valid states)
-   ========================================================================== */
+
 .hub-form {
   display: flex;
   flex-direction: column;
@@ -446,9 +439,7 @@ tbody tr:nth-child(even) {
   background-color: #e2e8f0;
 }
 
-/* ==========================================================================
-   Emergency Contacts
-   ========================================================================== */
+
 .contacts-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -518,9 +509,7 @@ tbody tr:nth-child(even) {
   color: #94a3b8;
 }
 
-/* ==========================================================================
-   Responsive Media Queries
-   ========================================================================== */
+
 @media (max-width: 900px) {
   .contacts-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
